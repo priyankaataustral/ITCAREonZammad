@@ -1,0 +1,31 @@
+{
+  "manifest_version": 3,
+  "name": "ITCare AI Assistant for Zammad",
+  "version": "1.0.0",
+  "description": "AI-powered ticket analysis and solution suggestions for Zammad helpdesk systems.",
+  "permissions": [
+    "activeTab",
+    "storage"
+  ],
+  "host_permissions": [
+    "https://itcaredev-hkeyh9cheucmbfbf.australiaeast-01.azurewebsites.net/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://*/*ticket/zoom/*",
+        "http://*/*ticket/zoom/*"
+      ],
+      "js": ["content.js"],
+      "css": ["styles.css"],
+      "run_at": "document_end"
+    }
+  ],
+  "icons": {
+    "16": "icon16.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  },
+  "author": "Austral Dynamics",
+  "homepage_url": "https://github.com/your-username/itcare-chrome-extension"
+}
